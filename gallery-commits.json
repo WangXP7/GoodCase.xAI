@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "52d3c453b565119bf8dfabdc5f93d7520956f8cd",
+  "snapshot": "f0d3c8b4f996933e6f0f3e9ee9651906ba57d6e4",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -254,8 +254,8 @@
       "scope": "codex/threejs-visual-top10/threejs-descent"
     },
     "codex/threejs-visual-top10/threejs-quake/index.html": {
-      "committedAt": "2026-12-02T14:43:17Z",
-      "commit": "52d3c453b565119bf8dfabdc5f93d7520956f8cd",
+      "committedAt": "2026-12-02T14:53:06Z",
+      "commit": "f0d3c8b4f996933e6f0f3e9ee9651906ba57d6e4",
       "scope": "codex/threejs-visual-top10/threejs-quake"
     },
     "codex/threejs-visual-top10/tidewater-dgreenheck/index.html": {
