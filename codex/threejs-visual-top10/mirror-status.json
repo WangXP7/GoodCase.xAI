@@ -2,9 +2,9 @@
   "sourceRef": "threejs-source",
   "sourceCommit": "6bb136635a0de08f2373d95ba2abe82ea481e9e7",
   "sourceProjects": 30,
-  "selfHostedProjects": 23,
+  "selfHostedProjects": 24,
   "sourceOnlyProjects": 0,
-  "publishedSiteBytes": 225173367,
+  "publishedSiteBytes": 262181612,
   "cases": [
     {
       "slug": "tria-prima-fable-52",
@@ -248,9 +248,10 @@
       "source": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/threejs-quake",
       "sourceScope": "code-only",
       "upstreamRevision": "6d6177b11f81f390d8e527dd5dd738d981eb13fa",
-      "status": "external-demo",
-      "note": "原游戏 PAK 需要单独授权。LibreQuake 的可再分发轻量包约 56 MB，仍超当前部署余量。",
-      "originalDemo": "https://mrdoob.github.io/three-quake/"
+      "status": "hosted",
+      "note": "本站单机体验为 LibreQuake/freepak 开放素材版，关卡与音画有别于商业原作。",
+      "originalDemo": "https://mrdoob.github.io/three-quake/",
+      "runtime": "codex/threejs-visual-top10/threejs-quake/app/index.html"
     },
     {
       "slug": "toy-maker",
