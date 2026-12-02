@@ -2,9 +2,9 @@
   "sourceRef": "threejs-source",
   "sourceCommit": "6bb136635a0de08f2373d95ba2abe82ea481e9e7",
   "sourceProjects": 30,
-  "selfHostedProjects": 22,
+  "selfHostedProjects": 23,
   "sourceOnlyProjects": 0,
-  "publishedSiteBytes": 218983421,
+  "publishedSiteBytes": 225173367,
   "cases": [
     {
       "slug": "tria-prima-fable-52",
@@ -171,9 +171,10 @@
       "source": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/slop-singapore",
       "sourceScope": "code-and-eligible-data",
       "upstreamRevision": "3b98b6765a658e7da241f11da569abb8b44d2822",
-      "status": "external-demo",
-      "note": "树木和地图数据另有来源，完整数据的重新分发权限待核实。",
-      "originalDemo": "https://zz85.github.io/slop-singapore/"
+      "status": "hosted",
+      "note": "本站发布中央城区；数据不含 Trees.sg 树木图层及外围瓦片。",
+      "originalDemo": "https://zz85.github.io/slop-singapore/",
+      "runtime": "codex/threejs-visual-top10/slop-singapore/app/index.html"
     },
     {
       "slug": "starter-kit-racing",
