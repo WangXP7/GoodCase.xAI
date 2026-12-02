@@ -54,6 +54,9 @@ async function main() {
 
 		}
 
+		const compatibleAssets = await COM_FetchPak( 'librequake-extra.pak', 'librequake-extra.pak' );
+		if ( compatibleAssets ) COM_AddPack( compatibleAssets );
+
 		await Host_Init( parms );
 
 		// Remove loading overlay
