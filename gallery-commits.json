@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "f0d3c8b4f996933e6f0f3e9ee9651906ba57d6e4",
+  "snapshot": "f3035d69887c44ad758e739dca49a5eedf2b2f4e",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -219,8 +219,8 @@
       "scope": "codex/threejs-visual-top10/papertrails"
     },
     "codex/threejs-visual-top10/procedural-tokyo/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-02T14:57:40Z",
+      "commit": "f3035d69887c44ad758e739dca49a5eedf2b2f4e",
       "scope": "codex/threejs-visual-top10/procedural-tokyo"
     },
     "codex/threejs-visual-top10/real-street-tower-defense/index.html": {
