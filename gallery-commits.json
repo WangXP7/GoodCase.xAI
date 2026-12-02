@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "decdfde25558f405784680f0e1dda802e16a5955",
+  "snapshot": "5e71ad5a79b7c27bf2f2027495aec3d15c72e1c9",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -239,8 +239,8 @@
       "scope": "codex/threejs-visual-top10/slop-singapore"
     },
     "codex/threejs-visual-top10/starter-kit-racing/index.html": {
-      "committedAt": "2026-11-19T02:13:45Z",
-      "commit": "0b21396455b3ebf0b6a1597e34027584bf8961ae",
+      "committedAt": "2026-12-02T14:29:58Z",
+      "commit": "5e71ad5a79b7c27bf2f2027495aec3d15c72e1c9",
       "scope": "codex/threejs-visual-top10/starter-kit-racing"
     },
     "codex/threejs-visual-top10/stick-and-steel/index.html": {
