@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "5e71ad5a79b7c27bf2f2027495aec3d15c72e1c9",
+  "snapshot": "9d213efdf06881104a3c64af040e6398e8a4c56a",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -279,8 +279,8 @@
       "scope": "codex/threejs-visual-top10/tria-prima-fable-52"
     },
     "codex/threejs-visual-top10/vale-dos-vinhedos-lucas579686-chatgpt-site/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-02T14:34:39Z",
+      "commit": "9d213efdf06881104a3c64af040e6398e8a4c56a",
       "scope": "codex/threejs-visual-top10/vale-dos-vinhedos-lucas579686-chatgpt-site"
     },
     "codex/threejs-visual-top10/water-ring-toss/index.html": {
