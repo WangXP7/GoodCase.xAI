@@ -2,9 +2,9 @@
   "sourceRef": "threejs-source",
   "sourceCommit": "6bb136635a0de08f2373d95ba2abe82ea481e9e7",
   "sourceProjects": 30,
-  "selfHostedProjects": 24,
+  "selfHostedProjects": 25,
   "sourceOnlyProjects": 0,
-  "publishedSiteBytes": 262181612,
+  "publishedSiteBytes": 320853796,
   "cases": [
     {
       "slug": "tria-prima-fable-52",
@@ -160,9 +160,10 @@
       "source": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/procedural-tokyo",
       "sourceScope": "project-snapshot",
       "upstreamRevision": "1984760653e4800adeadcb3505b1e92347415dc3",
-      "status": "external-demo",
-      "note": "上游代码未包含完整城市瓦片，部署版还依赖独立材质数据。",
-      "originalDemo": "https://jeantimex.github.io/tokyo/"
+      "status": "hosted",
+      "note": "本站保留涩谷站周围的 16 块中心建筑瓦片。",
+      "originalDemo": "https://jeantimex.github.io/tokyo/",
+      "runtime": "codex/threejs-visual-top10/procedural-tokyo/app/index.html?area=shibuya&radius=500"
     },
     {
       "slug": "slop-singapore",
