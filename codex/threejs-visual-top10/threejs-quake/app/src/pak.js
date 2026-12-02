@@ -152,7 +152,7 @@ Returns { data: Uint8Array, size: number } or null
 */
 export function COM_FindFile( filename ) {
 
-	const search = filename.toLowerCase();
+	const search = filename.toLowerCase().replace( /^(maps\/)lq_e0m([1-8])(\.bsp)$/, '$1e1m$2$3' );
 
 	// Search through loaded packs (reverse order - last added has priority)
 	for ( let i = 0; i < com_searchpaths.length; i ++ ) {

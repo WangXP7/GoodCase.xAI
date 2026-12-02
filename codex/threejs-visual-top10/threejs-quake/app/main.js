@@ -10,7 +10,6 @@ import { cls, cl } from './src/client.js';
 import { sv } from './src/server.js';
 import { scene, camera } from './src/gl_rmain.js';
 import { renderer } from './src/vid.js';
-import { Draw_CachePicFromPNG } from './src/gl_draw.js';
 import { XR_Init } from './src/webxr.js';
 
 const parms = {
@@ -61,18 +60,6 @@ async function main() {
 		if ( loadingOverlay ) {
 
 			loadingOverlay.remove();
-
-		}
-
-		// Preload custom menu images
-		try {
-
-			await Draw_CachePicFromPNG( 'gfx/mainmenu_ext.lmp', 'mainmenu.png' );
-			Sys_Printf( 'Loaded custom menu images\\n' );
-
-		} catch ( e ) {
-
-			Sys_Printf( 'Warning: Could not load custom menu images\\n' );
 
 		}
 
