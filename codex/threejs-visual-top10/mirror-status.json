@@ -2,9 +2,9 @@
   "sourceRef": "threejs-source",
   "sourceCommit": "6bb136635a0de08f2373d95ba2abe82ea481e9e7",
   "sourceProjects": 30,
-  "selfHostedProjects": 21,
+  "selfHostedProjects": 22,
   "sourceOnlyProjects": 0,
-  "publishedSiteBytes": 156994504,
+  "publishedSiteBytes": 218983421,
   "cases": [
     {
       "slug": "tria-prima-fable-52",
@@ -96,9 +96,10 @@
       "source": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/vale-dos-vinhedos-lucas579686-chatgpt-site",
       "sourceScope": "code-only",
       "upstreamRevision": "7798cd9771f99d5c99422789a9b94a69df6c3e3e",
-      "status": "external-demo",
-      "note": "Godot 工程需要完整 Web 导出和对应美术资源，体积超出当前部署余量。",
-      "originalDemo": "https://vale-dos-vinhedos.lucas579686.chatgpt.site/"
+      "status": "hosted",
+      "note": "上游 Godot Web 构建及 23 个校验分片均在本站，运行包约 61 MB。",
+      "originalDemo": "https://vale-dos-vinhedos.lucas579686.chatgpt.site/",
+      "runtime": "codex/threejs-visual-top10/vale-dos-vinhedos-lucas579686-chatgpt-site/app/index.html"
     },
     {
       "slug": "real-street-tower-defense",
