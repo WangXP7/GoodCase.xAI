@@ -55,7 +55,8 @@
       "upstreamRevision": "e5e937cb713fc2b6fc39b2abf4b3c3747996d1ea",
       "status": "source-only",
       "note": "上游现行许可保留车辆、地图和声音等发行资源。",
-      "originalDemo": "https://cot.kevinliu.studio/"
+      "originalDemo": "https://cot.kevinliu.studio/",
+      "projectSite": "https://wangxp7.github.io/GoodCase-Claude-of-Tanks/"
     },
     {
       "slug": "tidewater-dgreenheck",
@@ -110,7 +111,8 @@
       "upstreamRevision": "2a092a2b8d9f21c4826e3377acbcdbf64fe6923c",
       "status": "source-only",
       "note": "完整版本依赖大体积地图和在线服务，未得到可独立运行的轻量构建。",
-      "originalDemo": "https://3dtd.sgeht.net/"
+      "originalDemo": "https://3dtd.sgeht.net/",
+      "projectSite": "https://wangxp7.github.io/GoodCase-3DTD/"
     },
     {
       "slug": "bruno-simon",
@@ -121,7 +123,8 @@
       "upstreamRevision": "70764a94756cc4de564e493c8ba46c4b5fe03ed1",
       "status": "source-only",
       "note": "原站约 346 MiB，音乐等资源有单独许可。",
-      "originalDemo": "https://bruno-simon.com/"
+      "originalDemo": "https://bruno-simon.com/",
+      "projectSite": "https://wangxp7.github.io/GoodCase-Bruno-Simon/"
     },
     {
       "slug": "papertrails",
@@ -240,7 +243,8 @@
       "upstreamRevision": "e8570178df232cdc8e96d923c2fc2c760e67964a",
       "status": "source-only",
       "note": "引擎开源，所需关卡数据按原游戏独立条款提供。",
-      "originalDemo": "https://mrdoob.github.io/three-descent/"
+      "originalDemo": "https://mrdoob.github.io/three-descent/",
+      "projectSite": "https://wangxp7.github.io/GoodCase-Three-Descent/"
     },
     {
       "slug": "threejs-quake",
@@ -296,7 +300,8 @@
       "upstreamRevision": "b814e8b7b4c6b35bbdd41237a6998d53675984d3",
       "status": "source-only",
       "note": "完整工程超过 1 GiB，游戏依赖地图资产和在线服务。",
-      "originalDemo": "https://www.corosolto.com.br/"
+      "originalDemo": "https://www.corosolto.com.br/",
+      "projectSite": "https://wangxp7.github.io/GoodCase-CS-Brasil-v2/"
     },
     {
       "slug": "water-ring-toss",
