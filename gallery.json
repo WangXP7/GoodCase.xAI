@@ -27,7 +27,8 @@
       "agent": "Trae",
       "sort": "aurora-9",
       "duration": null,
-      "cover": "gallery-covers/0dfbbb1ff6580461.jpg"
+      "cover": "gallery-covers/0dfbbb1ff6580461.jpg",
+      "openOriginal": true
     },
     {
       "ns": "trae",
@@ -47,7 +48,8 @@
       "desc": "鹈鹕骑自行车 3D · 正常版",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/c1cd9547df0d6fb6.jpg"
+      "cover": "gallery-covers/c1cd9547df0d6fb6.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -57,7 +59,8 @@
       "desc": "恶魔轮盘——直面天命！ · BUCKSHOT ROULETTE",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/d2526fd9e4f30d60.jpg"
+      "cover": "gallery-covers/d2526fd9e4f30d60.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -67,7 +70,8 @@
       "desc": "恶魔轮盘——直面天命！ · BUCKSHOT ROULETTE",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/1d050ad1b668098c.jpg"
+      "cover": "gallery-covers/1d050ad1b668098c.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -86,7 +90,8 @@
       "desc": "檐下 · UNDER THE EAVES",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/eaves-v2.webp"
+      "cover": "gallery-covers/eaves-v2.webp",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -202,7 +207,8 @@
       "desc": "鹈鹕骑自行车 3D · 正常版",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/052481d85422bb26.jpg"
+      "cover": "gallery-covers/052481d85422bb26.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -232,7 +238,8 @@
       "desc": "俯视角纯割草 Roguelite · 蛇人战士在封闭黑暗废墟生存 10 分钟，尾击/毒瓶/诅咒/蛇人召集四技能真实联动，经验升级三选一与精英敌潮",
       "agent": "WorkBuddy + Step-5-Preview",
       "duration": null,
-      "cover": "workbuddy/snake-survivors/shots/02-battle.jpg"
+      "cover": "workbuddy/snake-survivors/shots/02-battle.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -270,7 +277,8 @@
       "desc": "Tidewater",
       "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
       "duration": null,
-      "cover": "gallery-covers/fd394365305a1855.jpg"
+      "cover": "gallery-covers/fd394365305a1855.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -319,7 +327,8 @@
       "desc": "按真实形制全程序化复原的天坛祈年殿：直径 32.72m、总高 38.2m，三层汉白玉圆台基与四出陛、28 根楠木柱（龙井柱鎏金蟠龙）、三重檐蓝琉璃瓦与重昂斗拱、龙凤和玺彩画与鎏金宝顶，昼夜光照切换",
       "agent": "WorkBuddy + Step-5-Preview",
       "duration": "约 1 小时 5 分钟",
-      "cover": "gallery-covers/temple-v2.webp"
+      "cover": "gallery-covers/temple-v2.webp",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -418,7 +427,8 @@
       "desc": "AURORA-9 · Orbital Insertion · Pad LC-17",
       "agent": "ZCode",
       "duration": null,
-      "cover": "gallery-covers/e7c638d11232f653.jpg"
+      "cover": "gallery-covers/e7c638d11232f653.jpg",
+      "openOriginal": true
     },
     {
       "ns": "zcode",
@@ -438,7 +448,8 @@
       "desc": "三重密室 · 3D 密室逃脱",
       "agent": "ZCode",
       "duration": null,
-      "cover": "zcode/T1密室3D游戏开发33m-74m-61m/shots/04-light-on.png"
+      "cover": "zcode/T1密室3D游戏开发33m-74m-61m/shots/04-light-on.png",
+      "openOriginal": true
     },
     {
       "ns": "zcode",
@@ -498,7 +509,8 @@
       "desc": "3D 透明水箱交互模拟",
       "agent": "ZCode",
       "duration": null,
-      "cover": "gallery-covers/33c2c87a5704328b.jpg"
+      "cover": "gallery-covers/33c2c87a5704328b.jpg",
+      "openOriginal": true
     },
     {
       "ns": "zcode",
@@ -558,7 +570,8 @@
       "desc": "3D 增量养成农场游戏 · 自动收蛋、GM 调参、旋转视角与实时日志",
       "agent": "Codex",
       "duration": null,
-      "cover": "gallery-covers/02278677e49e0548.jpg"
+      "cover": "gallery-covers/02278677e49e0548.jpg",
+      "openOriginal": true
     },
     {
       "ns": "codex",
@@ -648,7 +661,8 @@
       "desc": "纯代码生成的第一人称城市街景 · WASD 行走、鼠标环顾与程序化声音；基于 MIT 开源项目的本地复刻与 Pages 适配",
       "agent": "Codex + 原始生成模型未记录",
       "duration": null,
-      "cover": "codex/night-street/source/media/01-street.webp"
+      "cover": "codex/night-street/source/media/01-street.webp",
+      "openOriginal": true
     },
     {
       "ns": "codex",
@@ -658,7 +672,8 @@
       "desc": "致敬《牛来》的原创 3D 跑酷冒险 · 三重梦境、云羽收集、踏风破障，支持键盘与触屏，全部资源本地运行",
       "agent": "Codex",
       "duration": null,
-      "cover": "gallery-covers/b056a8e2a0a9d227.jpg"
+      "cover": "gallery-covers/b056a8e2a0a9d227.jpg",
+      "openOriginal": true
     },
     {
       "ns": "codex",
@@ -718,7 +733,8 @@
       "desc": "3D 肥羊砸罐增量游戏 · 磁吸拾币、现金技能树、账单构筑与破产轮回，可直接在线游玩",
       "agent": "Codex",
       "duration": null,
-      "cover": "codex/woolly-debts/preview.png"
+      "cover": "codex/woolly-debts/preview.png",
+      "openOriginal": true
     },
     {
       "ns": "codex",
@@ -753,7 +769,8 @@
       ],
       "duration": "约 45 分钟",
       "durationNote": "四轮累计制作与验证 44 分 41 秒，已扣除等待间隔",
-      "cover": "gallery-covers/95a042cf2b031c7d.jpg"
+      "cover": "gallery-covers/95a042cf2b031c7d.jpg",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -763,7 +780,8 @@
       "desc": "程序化搭建直列四缸 3D 模型：活塞 / 连杆 / 曲轴 / 气门 / 火花塞实时联动，720° 循环与 1-3-4-2 点火顺序可视化，支持角度定格、剖视、部件讲解与课堂讲义，Three.js 本地 vendor 零外部资源",
       "agent": "WorkBuddy + Hy4",
       "duration": "约 30 分钟",
-      "cover": "workbuddy/four-stroke-engine-3d/render/02-playing.png"
+      "cover": "workbuddy/four-stroke-engine-3d/render/02-playing.png",
+      "openOriginal": true
     },
     {
       "ns": "workbuddy",
@@ -773,7 +791,8 @@
       "desc": "程序化重建完整 DGX B300（Blackwell Ultra）整机：双层计算托盘、穿孔通风网、8 组 GPU / Grace CPU / NVLink 与液冷管路；支持模块分解、散热风道、透视外壳、11 类部件点选讲解与四种演示模式，Three.js 本地 vendor 零外部资产",
       "agent": "WorkBuddy + Hy4",
       "duration": "约 28 分钟",
-      "cover": "workbuddy/nvidia-b300-teaching-3d/render/01-initial.png"
+      "cover": "workbuddy/nvidia-b300-teaching-3d/render/01-initial.png",
+      "openOriginal": true
     },
     {
       "ns": "codex",
