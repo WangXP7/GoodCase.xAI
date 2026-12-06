@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
+  "snapshot": "78bd0f4c7b5585b6fbd807e4c12146af0e43bb96",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -294,8 +294,8 @@
       "scope": "codex/threejs-visual-top10/x-archive-2090638002003575214-claude-of-tanks-e14f3e12"
     },
     "codex/threejs-visual-top10/x-archive-auth-2081716631986983093-fa546a89/index.html": {
-      "committedAt": "2026-11-19T02:13:45Z",
-      "commit": "0b21396455b3ebf0b6a1597e34027584bf8961ae",
+      "committedAt": "2026-12-06T13:36:00Z",
+      "commit": "78bd0f4c7b5585b6fbd807e4c12146af0e43bb96",
       "scope": "codex/threejs-visual-top10/x-archive-auth-2081716631986983093-fa546a89"
     },
     "codex/threejs-visual-top10/x-archive-auth-2094239964162843048-f501587b/index.html": {
