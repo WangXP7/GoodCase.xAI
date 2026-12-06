@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "0a9f79f19c7c8ac608be1b48f1c4131c2268097b",
+  "snapshot": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -164,13 +164,13 @@
       "scope": "codex/threejs-visual-top10/boba-bar"
     },
     "codex/threejs-visual-top10/bruno-simon/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-06T13:15:14Z",
+      "commit": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
       "scope": "codex/threejs-visual-top10/bruno-simon"
     },
     "codex/threejs-visual-top10/cs-brasil-v2/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-06T13:15:14Z",
+      "commit": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
       "scope": "codex/threejs-visual-top10/cs-brasil-v2"
     },
     "codex/threejs-visual-top10/drcollect-github-io-demolition-derby/index.html": {
@@ -224,8 +224,8 @@
       "scope": "codex/threejs-visual-top10/procedural-tokyo"
     },
     "codex/threejs-visual-top10/real-street-tower-defense/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-06T13:15:14Z",
+      "commit": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
       "scope": "codex/threejs-visual-top10/real-street-tower-defense"
     },
     "codex/threejs-visual-top10/slop-new-york/index.html": {
@@ -249,8 +249,8 @@
       "scope": "codex/threejs-visual-top10/stick-and-steel"
     },
     "codex/threejs-visual-top10/threejs-descent/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-06T13:15:14Z",
+      "commit": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
       "scope": "codex/threejs-visual-top10/threejs-descent"
     },
     "codex/threejs-visual-top10/threejs-quake/index.html": {
@@ -289,8 +289,8 @@
       "scope": "codex/threejs-visual-top10/water-ring-toss"
     },
     "codex/threejs-visual-top10/x-archive-2090638002003575214-claude-of-tanks-e14f3e12/index.html": {
-      "committedAt": "2026-11-19T10:26:47Z",
-      "commit": "decdfde25558f405784680f0e1dda802e16a5955",
+      "committedAt": "2026-12-06T13:15:14Z",
+      "commit": "425fd67de357f51f49d1395bb279a2d48de1b4a9",
       "scope": "codex/threejs-visual-top10/x-archive-2090638002003575214-claude-of-tanks-e14f3e12"
     },
     "codex/threejs-visual-top10/x-archive-auth-2081716631986983093-fa546a89/index.html": {
