@@ -13,16 +13,15 @@ const IS_TOUCH = matchMedia('(pointer:coarse)').matches;
 /* ================= 言語（日本語 / English） ================= */
 // 保存された設定 → なければブラウザの言語（日本語以外は英語）
 let LANG = (() => {
-  try { const v = localStorage.getItem('seisi_lang'); if (v === 'ja' || v === 'en') return v; } catch (e) { }
-  const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-  return /^ja\b/i.test(langs[0] || '') ? 'ja' : 'en';
+  try { const saved = localStorage.getItem('seisi_lang'); if (['zh','en','ja'].includes(saved)) return saved; } catch {}
+  return 'zh';
 })();
 const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const STR = {
   ja: {
     docTitle: '3億分の1 - オンライン精子レース', tag: 'ONLINE Sperm RACE', h1: '3億分の1', lead: '一番乗りだけが、いのちになる。',
     namePh: 'なまえ（14文字まで）', iconTip: '写真を選ぶと精子の頭になります', iconSet: 'アイコンを登録しました', iconTitle: 'アイコンを合わせる', iconHelp: '写真をドラッグして位置を合わせてね', iconZoom: '写真の大きさ', iconOk: 'これにする', iconWrap: '頭への貼り方：小さく ↔ 頭まるごと', cancel: 'キャンセル', iconErr: '画像を読み込めませんでした', online: '発射', offline: '練習', connecting: '接続中…', leave: 'タイトルにもどる',
-    langBtn: '🌐 English', press: '圧力', stam: 'ブースト（スペース / 左クリック長押し）', mute: '音のON/OFF（M）',
+    langBtn: '🌐 中文', press: '圧力', stam: 'ブースト（スペース / 左クリック長押し）', mute: '音のON/OFF（M）',
     fail: 'サーバにつながりませんでした。「練習」で遊べます', lost: 'サーバとの接続が切れました',
     diff: ['ゆるふわコース', 'ふつうコース', '荒れ狂うコース', '地獄コース'],
     course: (n, st) => `コース：${n} ${st}`, joined: n => `${n} が参加！`, left: n => `${n} が退出`,
@@ -107,15 +106,74 @@ const STR = {
       comeback: ['Comeback', 'Fertilize after leaving the uterus in 6th or lower'], girl: ["It's a Girl", 'Fertilize as an X sperm'], boy: ["It's a Boy", 'Fertilize as a Y sperm'], twins: ['Twin Parent', 'Fertilize in a twins race'] },
     winAsk: "🥇 Winner's privilege: leave a message for the world", msgPh: 'Your message (max 80)', post: 'Post', skip: 'Skip', thanks: 'Message posted!', from: c => `Posting from ${c}`, unknown: 'Unknown',
   },
+  zh: {
+    docTitle:'三亿分之一 · 在线竞速',tag:'在线生命竞速',h1:'三亿分之一',lead:'只有第一名才能成为生命。',
+    namePh:'名字（最多 14 字）',iconTip:'选择头像照片',iconSet:'头像已保存',iconTitle:'调整头像',
+    iconHelp:'拖动照片调整位置',iconZoom:'照片大小',iconOk:'使用这张',iconWrap:'头像大小：小贴片 ↔ 整个头部',
+    cancel:'取消',iconErr:'无法读取图片',online:'发射',offline:'练习',connecting:'正在连接…',leave:'返回标题画面',
+    langBtn:'🌐 English',press:'压力',stam:'加速（按住空格或鼠标左键）',mute:'声音开关（M）',
+    fail:'无法连接服务器，仍可游玩「练习」。',lost:'已与服务器断开连接',
+    diff:['轻松赛道','普通赛道','狂暴赛道','地狱赛道'],
+    course:(n,st)=>`赛道：${n} ${st}`,joined:n=>`${n} 加入！`,left:n=>`${n} 离开`,
+    place:n=>`第 ${n} 名！`,time:t=>`用时 ${t}`,reached:(n,p)=>`${n} 已到达卵细胞！第 ${p} 名`,
+    lobby:(on,h,c,s)=>`${on?'联机':'练习'}：${h} 人 + ${c} 个电脑对手 ｜ ${s} 秒后发射`,
+    hint:touch=>touch?'左侧拖动转向 · 按加速键冲刺':'鼠标或 WASD 转向 · 按空格或鼠标左键加速',
+    launch:'发射！',ring:'加速环！',memBreak:'成功突破膜层！',memStuck:'被膜层困住了，使用加速冲出去！',
+    wbc:'被白细胞抓住了！',goal:'到达终点！',anon:'匿名选手',rank:(r,n)=>[r?String(r):'-',`/${n}`],
+    resWin:'🥚 成功受精，生命开始了',resPlace:n=>`第 ${n} 名完成`,resFail:'未能到达终点…',resTitle:'竞速结果',
+    remain:n=>`剩余 ${n}`,next:(c,s)=>`${c} ｜ ${s} 秒后开始下一场，停留即可加入`,
+    regions:[
+      ['阴道','酸性环境（pH 4），尽量与队伍同行'],
+      ['子宫颈','黏液迷宫，避开凹陷'],
+      ['子宫','免疫细胞活跃区'],
+      ['子宫输卵管交界处','观察入口开合的时机'],
+      ['输卵管峡部','避开管壁'],['输卵管壶腹部','循着卵细胞的信号前进'],
+    ],
+    shield:'集群暂时中和了酸性环境！',crypt:'落入宫颈凹陷，使用加速脱身！',ab:'抗精子抗体附着了，使用加速甩掉！',
+    abOff:'已甩掉抗体！',short:'⚡ 加速过载！松开等待恢复',mac:'差点被巨噬细胞吞掉！',
+    gate:'输卵管入口关闭，等它打开再通过',stick:'被管壁黏住了，试着沿中央游动',
+    capa:'已获能！解锁更强的加速',wave:'子宫收缩波！穿过发光圆环',surge:'⚠ 免疫反应增强，白细胞更活跃',
+    trail:'捕捉到卵细胞的化学信号',flow:'纤毛产生逆流，靠近管壁时流速较弱',
+    acro:'顶体反应！加速穿透透明带',drill:'透明带',
+    cortical:n=>`皮质反应：${n} 完成受精，卵细胞已封闭。`,fertMe:'受精成功，其他精子已无法进入',
+    bind:'已和透明带结合！连按加速，左右摆动推进！',fuse:'即将与卵细胞膜融合！',fertilized:'受精成功！',
+    blocked:'被皮质反应挡住了，已有选手先一步到达。',stBind:'结合',stAcro:'顶体反应',stFuse:'融合',
+    stages:[['受精卵','刚完成受精 · 两个细胞核相遇'],['二细胞期','约一天'],['四细胞期','约两天'],
+      ['八细胞期','约三天'],['桑椹胚','约四天'],['囊胚','约五天 · 从透明带孵出'],['胚胎','约第五周 · 心脏开始跳动'],['胎儿','约第十二周']],
+    writing:'正在写留言…',noWinner:'无人完成受精…',
+    botWin:['基因赢了。','我是电脑选手，但我赢了。','结果完全符合计算。','各位，下辈子再见。','准备哇哇大哭。'],
+    presets:{congrats:'👏 恭喜！',frustrated:'😭 差一点！',again:'🔥 再来一次！',gg:'🤝 打得好',cute:'🥚 好可爱'},
+    chatPh:'说点什么（最多 40 字）',sendChat:'发送',ready:'准备就绪',readyWait:'已准备，等待其他玩家',
+    pickCourse:'选择赛道',random:'随机',possessMe:n=>`接管电脑选手「${n}」，加入当前竞速`,
+    possessed:(a,n)=>`${a} 接管了「${n}」并加入比赛！`,specJoin:'比赛正在进行，可先观战，下一轮加入。',
+    spec:n=>`👀 正在观战：${n}`,specSub:'下一轮自动加入（◀ ▶ 切换观战目标）',solo:'立即与电脑竞速',
+    fameBtn:'🏆 获胜者留言',fameTitle:'🏆 获胜者留言',fameEmpty:'还没有留言，争做第一个吧！',close:'关闭',loading:'正在加载…',
+    rankBtn:'🏁 排行榜',rankTitle:'🏁 各赛道排行榜',rankEmpty:'暂无记录',
+    rankNote:'仅收录由服务器计时的在线正式比赛，练习和中途加入不计。',
+    myBest:(t,r,n)=>`个人最佳：<b>${t}</b>（第 ${r} 名，共 ${n} 人）`,noBest:'个人最佳：暂无记录',
+    recNew:(t,r,p)=>`🎉 个人最佳！${t}（第 ${r} 名）${p?`<small>此前：${p}</small>`:''}`,
+    recOld:(t,b,r)=>`用时 ${t} / 最佳 ${b}（第 ${r} 名）`,
+    twinsToast:'🥚🥚 本轮有两个卵细胞，最多两名选手完成受精。',twinsTag:'🥚🥚 双胞胎机会',
+    chrX:'♀ X 精子：速度略慢，耐力更强',chrY:'♂ Y 精子：速度更快，耐力较弱',
+    firstEgg:n=>`🥚 ${n} 已使第一个卵细胞受精！还剩一个机会`,
+    sexF:'女孩',sexM:'男孩',twinsOf:(a,b)=>a===b?`双胞胎 · 两个${a}`:`双胞胎 · ${a}和${b}`,twinWin:'🥚🥚 双胞胎即将诞生！',
+    achBtn:(n,m)=>`🎖 成就 ${n}/${m}`,achTitle:'🎖 成就',achNew:n=>`🎖 已解锁：${n}`,achNote:'成就保存在此设备',
+    ach:{first:['第一个生命','完成受精'],reach:['抵达终点','到达卵细胞'],clean:['躲过免疫系统','未被白细胞或巨噬细胞抓住'],
+      eco:['保持冷静','全程未让加速过载'],sweet:['甜食爱好者','一场竞速中收集 25 个糖分'],surf:['乘流而上','一场竞速中穿过 8 个加速环'],
+      hell:['地狱冠军','在地狱赛道完成受精'],allc:['赛道大师','在四条赛道均到达终点'],comeback:['绝地反超','离开子宫时排在第六名或之后，最终完成受精'],
+      girl:['女孩诞生','以 X 精子完成受精'],boy:['男孩诞生','以 Y 精子完成受精'],twins:['双胞胎家长','在双胞胎赛局中完成受精']},
+    winAsk:'🥇 第一名可以给世界留句话',msgPh:'留言（最多 80 字）',post:'发布',skip:'跳过',thanks:'留言已发布！',from:c=>`来自 ${c}`,unknown:'未知',
+  },
+
 };
 const T = (k, ...a) => { const v = STR[LANG][k]; return typeof v === 'function' ? v(...a) : v; };
 const BOT_EN = { 'ムキムキ太郎': 'Buff Taro', '鞭毛マスター': 'Flagella Master', 'およげたい焼き': 'Swimming Taiyaki', 'ミトコンド里子': 'Mito Chondria', 'ダッシュ丸': 'Dashmaru', 'エリート3号': 'Elite No.3', 'のんびり精': 'Lazy Swimmer', 'ジェット鞭毛': 'Jet Tail', 'スイマー佐藤': 'Swimmer Sato', 'ミスター卵': 'Mr. Egg', 'オタマ': 'Tadpole', 'ターボ精ちゃん': 'Turbo-chan', '一番乗り': 'First In Line', 'DNA運び屋': 'DNA Courier' };
 // 名前なしの既定名は、見ている人の言語で表示する
-const ANON_NAMES = ['ななしの精子', '名無しの精子', 'Nameless Sperm', 'Anonymous'];
+const ANON_NAMES = ['ななしの精子', '名無しの精子', 'Nameless Sperm', 'Anonymous', '匿名选手'];
 const dname = p => ANON_NAMES.includes(p.name) ? T('anon') : p.bot && LANG === 'en' ? (BOT_EN[p.name] || p.name) : p.name;
 const diffName = d => T('diff')[d.lv - 1];
 function applyLang() {
-  document.documentElement.lang = LANG;
+  document.documentElement.lang = LANG === 'zh' ? 'zh-CN' : LANG;
   document.title = T('docTitle');
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = T(el.dataset.i18n);
   const ni = document.getElementById('name');
@@ -1817,7 +1875,7 @@ try { myColor = localStorage.getItem('seisi_color') || myColor; const n = localS
 function renderSwatches() { $('sw').innerHTML = ''; for (const c of COLORS) { const i = document.createElement('i'); i.style.background = c; if (c === myColor) i.className = 'on'; i.onclick = () => { myColor = c; try { localStorage.setItem('seisi_color', c); } catch (e) { } renderSwatches(); }; $('sw').appendChild(i); } }
 renderSwatches();
 applyLang(); updateAchBtn();
-$('bLang').onclick = () => { LANG = LANG === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('seisi_lang', LANG); } catch (e) { } applyLang(); updateAchBtn(); };
+$('bLang').onclick = () => { LANG = LANG === 'zh' ? 'en' : LANG === 'en' ? 'ja' : 'zh'; try { localStorage.setItem('seisi_lang', LANG); } catch (e) { } applyLang(); updateAchBtn(); };
 // アイコン：写真を選ぶ → 丸い枠に合わせて切り抜き（精子のプレビュー付き）→ 96×96 の JPEG（数 KB）
 let myIcon = '', myWrap = FACE_A;
 try { myIcon = localStorage.getItem('seisi_icon') || ''; myWrap = clamp(+localStorage.getItem('seisi_wrap') || FACE_A, .9, 3); } catch (e) { }

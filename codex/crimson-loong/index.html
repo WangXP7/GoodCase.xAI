@@ -12,7 +12,14 @@ canvas#c{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:b
 #snd{position:fixed;right:18px;bottom:16px;font:600 11px/1 -apple-system,system-ui,sans-serif;letter-spacing:.08em;color:#f3d9bd;background:rgba(40,10,10,.42);padding:9px 13px;border-radius:999px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(243,217,189,.18);transition:opacity .8s;pointer-events:none;opacity:0;z-index:4}
 #cr{position:fixed;left:18px;bottom:18px;font:500 10px/1 -apple-system,system-ui,sans-serif;letter-spacing:.14em;color:rgba(243,217,189,.42);text-transform:uppercase;pointer-events:none;transition:opacity 2s;opacity:0;z-index:4;max-width:calc(100vw - 200px)}
 @media (max-width:700px){#cr{bottom:58px;max-width:calc(100vw - 36px);line-height:1.6}}
-</style></head>
+</style>
+<style id="goodcase-locale-css">
+[data-goodcase-language-control]{position:fixed;z-index:2147483000;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;gap:2px;align-items:center;padding:3px;background:#0b1421ed;border:1px solid #55728b;border-radius:6px;color:#edf5ff;white-space:nowrap;pointer-events:auto;font:12px system-ui,sans-serif}
+[data-goodcase-language-control] button{font:inherit;cursor:pointer;border:1px solid transparent;padding:5px 8px;color:inherit;background:none;border-radius:3px;line-height:1.15}
+[data-goodcase-language-control] button[aria-pressed="true"]{color:#fff;background:#24496a;border-color:#779bbb}
+[data-goodcase-language-control] button:focus-visible{outline:2px solid #b9e1ff;outline-offset:2px}
+</style><script src="/GoodCase.xAI/goodcase-locale.js?v=20261206" data-goodcase-locale="loong"></script>
+</head>
 <body><canvas id="c"></canvas>
 <div id="ld"><b>赤龍</b><i>Crimson Loong</i><div id="bar"><s></s></div><div id="st">waking</div></div>
 <div id="snd">click for sound</div>
