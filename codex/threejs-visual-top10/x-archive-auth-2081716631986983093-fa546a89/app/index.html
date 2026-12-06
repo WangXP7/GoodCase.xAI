@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
@@ -69,6 +69,15 @@
     </script>
     <script type="module" crossorigin src="./assets/index-CodBOnR0.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-D2Wb2Def.css">
+      <style>
+      #starfall-language{position:fixed;top:calc(var(--sf-topbar,62px) + 5px);left:50%;transform:translateX(-50%);z-index:10000;display:flex;gap:3px;padding:3px;background:#0b1421ee;border:1px solid #42617a;border-radius:6px;font:13px system-ui,sans-serif}
+      body:has(#boot) #starfall-language{top:max(9px,env(safe-area-inset-top))}
+      #starfall-language button{padding:5px 9px;color:#cfdfec;background:transparent;border:1px solid transparent;border-radius:3px;cursor:pointer;font:inherit}
+      #starfall-language button[aria-pressed="true"]{background:#20415a;border-color:#6e9cbb;color:#fff}
+      #starfall-language button:focus-visible{outline:2px solid #a4d9fb;outline-offset:2px}
+      :lang(zh-CN) #ui, :lang(zh-CN) #boot{font-family:Rajdhani,"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+    </style>
+    <script defer src="./starfall-zh.js"></script>
   </head>
   <body>
     <canvas id="viewport"></canvas>
@@ -120,7 +129,9 @@
         #boot { display: none !important; }
       </style>
       <div id="fallback">
-        <h1>Starfall</h1>
+        <h1>星陨 · Starfall</h1>
+        <p lang="zh-CN">这是一款浏览器太空即时战略游戏。请启用 JavaScript，并使用支持 WebGL 2 的浏览器游玩。</p>
+        <div lang="en">
         <p class="lede">
           A Homeworld-style, universe-scale real-time strategy game that runs in
           a browser. This page needs JavaScript and WebGL&nbsp;2 to play.
@@ -211,6 +222,7 @@
           write-up in
           <a href="https://x.com/mikeluan123/status/2081716631986983093" rel="noreferrer noopener">the build thread</a>.
         </p>
+        </div>
       </div>
     </noscript>
   </body>
