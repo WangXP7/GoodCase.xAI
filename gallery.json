@@ -105,6 +105,17 @@
     },
     {
       "ns": "workbuddy",
+      "dir": "fanren-xutanding-battle",
+      "entry": "index.html",
+      "title": "凡人修仙传 · 霜阙夺鼎",
+      "desc": "《凡人修仙传》虚天鼎大战 · 月夜冰宫八卦法阵上的 Boss 战：长按御剑连发、七星剑阵、玄玉盾反震、苍龙破，三阶段赤翎魔君与破绽读条，全程序化 Three.js 建模与 WebAudio 合成音效",
+      "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
+      "duration": null,
+      "cover": "workbuddy/fanren-xutanding-battle/cover.jpg",
+      "openOriginal": true
+    },
+    {
+      "ns": "workbuddy",
       "dir": "gummy-bears",
       "entry": "index.html",
       "title": "软糖熊 · 可抓取软体糖果物理",
