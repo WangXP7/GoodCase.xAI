@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "99603f5fe3f9a3df8c98abb00fdf678d7e1aba70",
+  "snapshot": "9c817ab989acc7fc0659e148d97c90b39aa5bf01",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -362,6 +362,11 @@
       "committedAt": "2026-11-15T05:15:50Z",
       "commit": "8c68acb5d0282efecca5338899513201142398fd",
       "scope": "workbuddy/emberfall-rpg"
+    },
+    "workbuddy/fanren-xutanding-battle/index.html": {
+      "committedAt": "2026-12-21T14:25:27Z",
+      "commit": "9c817ab989acc7fc0659e148d97c90b39aa5bf01",
+      "scope": "workbuddy/fanren-xutanding-battle"
     },
     "workbuddy/four-stroke-engine-3d/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
