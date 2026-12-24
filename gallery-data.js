@@ -7,6 +7,7 @@
   set('trae/glsl-poster','轨道核心 · 霓虹海报','视觉艺术|WebGL / GLSL');
   set('workbuddy/buckshot-roulette','恶魔轮盘 · 初版','游戏|策略博弈');
   set('workbuddy/buckshot-roulette-v2','恶魔轮盘 · 第二版','游戏|策略博弈');
+  set('workbuddy/cinder-gyro','炽轮斗场 · 赛博陀螺斗技','游戏|动作冒险|3D|Three.js');
   set('workbuddy/deepseek-ai-search','灵犀搜索 · AI 搜索引擎','工具面板|文档研究');
   set('workbuddy/eaves','檐下 · UNDER THE EAVES','游戏|经营养成|3D','以微缩小屋和猫咪日常为主题的三维陪伴游戏。等距视角、暖色家居氛围与猫咪角色，配套完整的玩法、美术及技术设计资料。');
   set('workbuddy/diorama-winter','冬日微缩 · 折纸暖屋','建模|3D|Blender|视觉艺术');

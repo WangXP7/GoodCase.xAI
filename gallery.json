@@ -116,6 +116,17 @@
     },
     {
       "ns": "workbuddy",
+      "dir": "cinder-gyro",
+      "entry": "index.html",
+      "title": "炽轮斗场 · 赛博陀螺斗技",
+      "desc": "原创网页陀螺对战 · 工坊四槽位拼装 35g 陀螺，手动发射抢开局，读红色预警招架、趁破绽冲刺、满充能爆裂，挑战铁皮蝉 → 赤炎天狗五阵擂主；征集抽包凑绝品神轮，Three.js r170 全程序化零外部素材",
+      "agent": "WorkBuddy + DeepSeek-V4.1-Flash",
+      "duration": null,
+      "cover": "workbuddy/cinder-gyro/cover.jpg",
+      "openOriginal": true
+    },
+    {
+      "ns": "workbuddy",
       "dir": "gummy-bears",
       "entry": "index.html",
       "title": "软糖熊 · 可抓取软体糖果物理",
