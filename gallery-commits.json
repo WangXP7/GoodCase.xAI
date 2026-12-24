@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "9c817ab989acc7fc0659e148d97c90b39aa5bf01",
+  "snapshot": "f1723c49898c538a648505524f45137a05f1269b",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -342,6 +342,11 @@
       "committedAt": "2026-11-15T05:15:50Z",
       "commit": "8c68acb5d0282efecca5338899513201142398fd",
       "scope": "workbuddy/buckshot-roulette"
+    },
+    "workbuddy/cinder-gyro/index.html": {
+      "committedAt": "2026-12-24T17:50:26Z",
+      "commit": "f1723c49898c538a648505524f45137a05f1269b",
+      "scope": "workbuddy/cinder-gyro"
     },
     "workbuddy/deepseek-ai-search/README.md": {
       "committedAt": "2026-11-15T05:15:50Z",
