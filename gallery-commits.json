@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "f1723c49898c538a648505524f45137a05f1269b",
+  "snapshot": "6f03fc7056637ea53f877e50ba3e5f01aaa2b2b3",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -382,6 +382,11 @@
       "committedAt": "2026-11-15T05:15:50Z",
       "commit": "8c68acb5d0282efecca5338899513201142398fd",
       "scope": "workbuddy/gummy-bears"
+    },
+    "workbuddy/gyro-ascension/index.html": {
+      "committedAt": "2026-12-26T09:02:22Z",
+      "commit": "6f03fc7056637ea53f877e50ba3e5f01aaa2b2b3",
+      "scope": "workbuddy/gyro-ascension"
     },
     "workbuddy/hy4-mcp-shooter/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
