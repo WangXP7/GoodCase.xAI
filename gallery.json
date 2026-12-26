@@ -1481,6 +1481,17 @@
       "duration": "未公开",
       "durationNote": "原作制作耗时",
       "sort": "threejs-visual-30"
+    },
+    {
+      "ns": "workbuddy",
+      "dir": "gyro-ascension",
+      "entry": "index.html",
+      "title": "爆旋陀螺 · 星核工坊",
+      "desc": "原生 Canvas 2D 增量养成：训练爆旋、升级四个核心部件、挑战三场试炼，在星尘升格中建立自己的旋转协议。",
+      "agent": "Codex + GPT-6",
+      "duration": "约 25 分钟",
+      "openOriginal": true,
+      "sort": "gyro-ascension"
     }
   ]
 }

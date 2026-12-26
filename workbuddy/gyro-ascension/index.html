@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1117" />
+    <meta name="description" content="爆旋陀螺 · 星核工坊，一款从零打造的浏览器增量养成游戏。" />
+    <title>爆旋陀螺 · 星核工坊</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#main" aria-label="返回星核工坊">
+          <span class="brand-mark">R</span>
+          <span class="brand-copy">
+            <strong>爆旋陀螺</strong>
+            <small>星核工坊 / ROTORBOUND</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <button class="nav-item is-active" data-view="forge">核心舱</button>
+          <button class="nav-item" data-view="trials">试炼台</button>
+          <button class="nav-item" data-view="archive">档案库</button>
+        </nav>
+
+        <div class="resource-strip" aria-label="资源">
+          <div class="resource-chip">
+            <span class="resource-icon coin-icon">✦</span>
+            <span><small>齿轮币</small><strong id="creditsValue">340</strong></span>
+          </div>
+          <div class="resource-chip">
+            <span class="resource-icon dust-icon">◈</span>
+            <span><small>星尘</small><strong id="dustValue">0</strong></span>
+          </div>
+          <button class="icon-button" id="soundButton" type="button" aria-label="切换音效" title="切换音效">♫</button>
+        </div>
+      </header>
+
+      <main id="main" class="page-wrap">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">ROTATION PROTOCOL 07</p>
+            <h1>让每一次旋转，都成为下一次跃迁。</h1>
+          </div>
+          <div class="heading-metrics">
+            <span class="status-dot"></span>
+            <span>工坊在线</span>
+            <span class="divider"></span>
+            <span id="saveStatus">自动保存已开启</span>
+          </div>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="arena-column" aria-label="旋转演练台">
+            <div class="arena-frame" id="arenaFrame">
+              <div class="frame-topline">
+                <div>
+                  <p class="panel-kicker">LIVE ROTATION DECK</p>
+                  <h2 id="arenaTitle">静默待机 · 训练模式</h2>
+                </div>
+                <div class="frame-code">SECTOR <b>08—A</b></div>
+              </div>
+
+              <div class="canvas-wrap">
+                <canvas id="arenaCanvas" width="900" height="560" aria-label="陀螺旋转演示区域"></canvas>
+                <div class="canvas-vignette" aria-hidden="true"></div>
+                <div class="arena-scanline" aria-hidden="true"></div>
+                <div class="arena-overlay top-left">
+                  <span>回转效率</span>
+                  <strong id="efficiencyValue">00.0%</strong>
+                </div>
+                <div class="arena-overlay top-right">
+                  <span>当前构筑</span>
+                  <strong id="buildName">曙光试作体</strong>
+                </div>
+                <div class="arena-center-readout">
+                  <span id="runLabel">准备起旋</span>
+                  <strong id="speedValue">000</strong>
+                  <small>RPM / 估算转速</small>
+                </div>
+                <div class="arena-overlay bottom-left">
+                  <span>连段</span>
+                  <strong id="comboValue">× 0</strong>
+                </div>
+                <div class="arena-overlay bottom-right">
+                  <span>计时</span>
+                  <strong id="timerValue">00.0</strong>
+                </div>
+              </div>
+
+              <div class="arena-status-row">
+                <div class="stat-meter">
+                  <div class="meter-label"><span>旋转动能</span><b id="momentumText">0 / 100</b></div>
+                  <div class="meter-track"><i id="momentumBar"></i></div>
+                </div>
+                <div class="stat-meter charge-meter">
+                  <div class="meter-label"><span>星核充能</span><b id="chargeText">0%</b></div>
+                  <div class="meter-track"><i id="chargeBar"></i></div>
+                </div>
+              </div>
+
+              <div class="action-dock">
+                <button class="action-button primary-action" id="spinButton" type="button">
+                  <span class="action-key">SPACE</span>
+                  <span class="action-copy"><b>开始爆旋</b><small>点击或按空格维持动能</small></span>
+                  <span class="action-arrow">↗</span>
+                </button>
+                <button class="action-button" id="resonanceButton" type="button" disabled>
+                  <span class="action-key">R</span>
+                  <span class="action-copy"><b>共振脉冲</b><small>消耗 25% 充能</small></span>
+                </button>
+                <button class="action-button" id="overdriveButton" type="button" disabled>
+                  <span class="action-key">SHIFT</span>
+                  <span class="action-copy"><b>超载爆旋</b><small>消耗 70% 充能</small></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="mission-ribbon">
+              <div class="mission-flag">CURRENT DIRECTIVE</div>
+              <div class="mission-copy">
+                <strong id="missionTitle">让训练台先亮起来</strong>
+                <span id="missionDescription">完成一次 8 秒训练，获取第一笔齿轮币。</span>
+              </div>
+              <div class="mission-progress"><span id="missionProgress">0 / 1</span><i><b id="missionBar"></b></i></div>
+              <button class="text-button" data-view="trials" type="button">查看试炼 →</button>
+            </div>
+          </section>
+
+          <aside class="control-column">
+            <div class="control-panel" id="forgeView" data-panel="forge">
+              <div class="panel-heading">
+                <div>
+                  <p class="panel-kicker">CORE ASSEMBLY</p>
+                  <h2>核心舱</h2>
+                </div>
+                <span class="power-badge"><small>总战力</small><b id="powerValue">42</b></span>
+              </div>
+              <div class="build-summary">
+                <div class="build-orbit"><span>RB</span></div>
+                <div><strong id="summaryName">曙光试作体</strong><span id="summaryLine">平衡型 · 可持续回转</span></div>
+                <span class="rarity-chip">R—01</span>
+              </div>
+              <div class="part-list" id="partList"></div>
+              <div class="upgrade-footnote"><span class="info-mark">i</span> 部件升级会同步提高训练收益与试炼稳定性。</div>
+              <div class="prestige-card">
+                <div>
+                  <p class="panel-kicker">ASCENSION</p>
+                  <strong>升格为星尘核心</strong>
+                  <span id="prestigeText">累计回转 600 圈后开放永久增幅。</span>
+                </div>
+                <button id="prestigeButton" type="button" disabled>升格</button>
+              </div>
+            </div>
+
+            <div class="control-panel is-hidden" id="trialsView" data-panel="trials">
+              <div class="panel-heading">
+                <div>
+                  <p class="panel-kicker">TRIALS / 03</p>
+                  <h2>试炼台</h2>
+                </div>
+                <span class="power-badge"><small>已完成</small><b id="defeatedValue">0 / 3</b></span>
+              </div>
+              <p class="panel-intro">把训练台积累的转速，带进三场短促的核心对决。成功会解锁更高的齿轮币倍率。</p>
+              <div class="trial-list" id="trialList"></div>
+              <div class="trial-tip"><span>规则</span> 试炼中持续点击爆旋键，动能越高，结算评分越高。</div>
+            </div>
+
+            <div class="control-panel is-hidden" id="archiveView" data-panel="archive">
+              <div class="panel-heading">
+                <div>
+                  <p class="panel-kicker">ARCHIVE / SIGNAL LOG</p>
+                  <h2>档案库</h2>
+                </div>
+                <span class="power-badge"><small>运行天数</small><b id="daysValue">01</b></span>
+              </div>
+              <div class="archive-stats">
+                <div><span>累计回转</span><strong id="totalTurnsValue">0</strong></div>
+                <div><span>最高转速</span><strong id="peakSpeedValue">0</strong></div>
+                <div><span>训练收益</span><strong id="earnedValue">0</strong></div>
+                <div><span>成功率</span><strong id="winRateValue">—</strong></div>
+              </div>
+              <div class="log-card"><span class="log-dot"></span><div><strong>星核协议已接入</strong><p>每一次训练都会写入本地档案。离开工坊时，旋转协议仍会为你保留少量离线收益。</p></div></div>
+              <button class="reset-button" id="resetButton" type="button">清除本地档案并重置</button>
+            </div>
+          </aside>
+        </div>
+
+        <section class="insight-row" aria-label="运营数据">
+          <article class="insight-card insight-highlight">
+            <div class="insight-icon">↻</div>
+            <div><span>稳定产出</span><strong><b id="incomeValue">0</b> 齿轮币 / 轮</strong><small>随核心等级实时变化</small></div>
+          </article>
+          <article class="insight-card">
+            <div class="insight-index">01</div>
+            <div><span>下一节点</span><strong id="nextUnlock">回声锋环</strong><small id="nextUnlockText">升级刃环，解锁连段加成</small></div>
+          </article>
+          <article class="insight-card">
+            <div class="insight-index">02</div>
+            <div><span>工坊准则</span><strong>先稳住，再加速。</strong><small>动能归零前按下脉冲，收益更高</small></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <dialog class="trial-modal" id="trialModal" aria-labelledby="modalTitle">
+      <div class="modal-heading">
+        <div><p class="panel-kicker">SELECT A TRIAL</p><h2 id="modalTitle">选择对手</h2></div>
+        <button class="close-button" id="closeModalButton" type="button" aria-label="关闭">×</button>
+      </div>
+      <p class="modal-intro">每场试炼限时 16 秒。按住你的节奏，别让星核熄灭。</p>
+      <div class="modal-trials" id="modalTrials"></div>
+    </dialog>
+
+    <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+    <div class="corner-mark" aria-hidden="true">RB / 07<br />STAY IN MOTION</div>
+    <script src="app.js"></script>
+  </body>
+</html>

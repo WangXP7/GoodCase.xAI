@@ -8,6 +8,7 @@
   set('workbuddy/buckshot-roulette','恶魔轮盘 · 初版','游戏|策略博弈');
   set('workbuddy/buckshot-roulette-v2','恶魔轮盘 · 第二版','游戏|策略博弈');
   set('workbuddy/cinder-gyro','炽轮斗场 · 赛博陀螺斗技','游戏|动作冒险|3D|Three.js');
+  set('workbuddy/gyro-ascension','爆旋陀螺 · 星核工坊','游戏|经营养成|动作冒险|Canvas 2D','原生 Canvas 2D 增量养成：训练爆旋、升级部件、挑战试炼并通过星尘升格获得永久增幅。');
   set('workbuddy/deepseek-ai-search','灵犀搜索 · AI 搜索引擎','工具面板|文档研究');
   set('workbuddy/eaves','檐下 · UNDER THE EAVES','游戏|经营养成|3D','以微缩小屋和猫咪日常为主题的三维陪伴游戏。等距视角、暖色家居氛围与猫咪角色，配套完整的玩法、美术及技术设计资料。');
   set('workbuddy/diorama-winter','冬日微缩 · 折纸暖屋','建模|3D|Blender|视觉艺术');
