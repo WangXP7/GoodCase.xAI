@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="430" height="28" viewBox="0 0 430 28" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="lacquer" x1="0" y1=".1" x2="0" y2="1"><stop stop-color="#ee7339"/><stop offset=".13" stop-color="#c84020"/><stop offset=".55" stop-color="#af291b"/><stop offset="1" stop-color="#78181c"/></linearGradient>
+<linearGradient id="glaze" x1="0" y1=".1" x2="0" y2="1"><stop stop-color="#256059"/><stop offset=".25" stop-color="#163c3e"/><stop offset="1" stop-color="#0d262d"/></linearGradient>
+<linearGradient id="glass" x1="0" y1=".1" x2=".8" y2="1"><stop stop-color="#193638"/><stop offset=".42" stop-color="#0d212b"/><stop offset="1" stop-color="#081820"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#ffe7a1"/><stop offset=".23" stop-color="#b37b38"/><stop offset=".44" stop-color="#f1ca72"/><stop offset="1" stop-color="#91542b"/></linearGradient>
+<pattern id="pattern" width="28" height="31" patternUnits="userSpaceOnUse" patternTransform="skewX(-8)"><path d="M0 0L14 9L28 0M0 6L14 15L28 6M-14 16L0 25L14 16L28 25L42 16M-14 22L0 31L14 22L28 31L42 22" stroke="#c4dbc0" opacity=".11" fill="none" stroke-width="1.2"/></pattern>
+</defs>
+<g transform="translate(215 14) "><g transform="scale(-1 1)"><path d="M14 -1L203 0L14 1L26 5L56 4L34 8Z" fill="url(#metal)"/>
+<path d="M16 0L39 -5L50 0L37 4Z" fill="#d49f54"/><path d="M72 0L81 -3L90 0L81 3Z" fill="#e4b473"/></g><g transform="scale(1 1)"><path d="M14 -1L203 0L14 1L26 5L56 4L34 8Z" fill="url(#metal)"/>
+<path d="M16 0L39 -5L50 0L37 4Z" fill="#d49f54"/><path d="M72 0L81 -3L90 0L81 3Z" fill="#e4b473"/></g></g><path d="M215 1L230 14L215 27L200 14Z" stroke="#dfb671" stroke-width="1.5" fill="#0b242b"/><path d="M215 7L221 14L215 21L209 14Z" fill="url(#metal)"/>
+</svg>

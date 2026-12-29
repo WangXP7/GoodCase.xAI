@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 34" preserveAspectRatio="none" width="600" height="34">
+<defs>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#ffffc2" stop-opacity=".3"/><stop offset=".42" stop-color="#fff4c8" stop-opacity=".10"/>
+    <stop offset=".48" stop-color="#0a1719" stop-opacity="0"/><stop offset="1" stop-color="#090e10" stop-opacity=".28"/>
+  </linearGradient>
+  <pattern id="divisions" width="60" height="34" patternUnits="userSpaceOnUse">
+    <path d="M0 1V33" stroke="#060e1d" stroke-width="4" opacity=".46"/><path d="M2 2V11" stroke="#ffffbd" stroke-width="1.6" opacity=".55"/>
+  </pattern>
+</defs>
+<rect width="600" height="34" fill="url(#sheen)"/>
+<rect width="600" height="34" fill="url(#divisions)"/>
+<path d="M1 32V1H599V32Z" fill="none" stroke="#e7cc87" stroke-opacity=".36" stroke-width="2"/>
+</svg>

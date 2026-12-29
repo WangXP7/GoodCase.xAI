@@ -712,10 +712,11 @@
       "dir": "serpent-survivor",
       "entry": "index.html",
       "title": "蛇裔 · 余烬圣所",
-      "desc": "俯视角纯割草 Roguelite · 全高战场与悬浮技能栏、分阶段递增敌潮、10 分钟生存、毒咒爆炸联动、升级三选一与精英黑潮；支持离线游玩",
-      "agent": "Codex + GPT-6.1 Sol",
-      "duration": null,
-      "cover": "gallery-covers/4d78589e1e518bbe.jpg"
+      "desc": "2.0 · 俯视角生存 Roguelite。在十分钟菌潮中以尾击、毒瓶、诅咒和蛇人召集引爆连锁反应。可切换精绘与矢量画风，配有原创管弦乐。 · 总耗时约 3 小时 42 分钟",
+      "agent": "Codex + GPT-6.1 Sol / GPT-6.3 Astra",
+      "duration": "约 3 小时 42 分钟",
+      "cover": "codex/serpent-survivor/shots/cover-v2.jpg",
+      "durationNote": "截至 2.0 成品交付，按原版至 2.0 的 9 轮实际执行时间累计，含各轮制作、测试和原版发布，排除轮次间等待及后续版本。"
     },
     {
       "ns": "codex",

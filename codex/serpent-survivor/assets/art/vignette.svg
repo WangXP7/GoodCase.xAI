@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" width="960" height="600" viewBox="0 0 960 600" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="v"><stop offset=".4" stop-color="#07141b" stop-opacity="0"/><stop offset=".75" stop-color="#06131a" stop-opacity=".14"/><stop offset="1" stop-color="#020912" stop-opacity=".62"/></radialGradient>
+</defs>
+<rect width="960" height="600" fill="url(#v)"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="416" height="84" viewBox="0 0 416 84" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+
+<linearGradient id="lacquer" x1="0" y1=".1" x2="0" y2="1"><stop stop-color="#ee7339"/><stop offset=".13" stop-color="#c84020"/><stop offset=".55" stop-color="#af291b"/><stop offset="1" stop-color="#78181c"/></linearGradient>
+<linearGradient id="glaze" x1="0" y1=".1" x2="0" y2="1"><stop stop-color="#256059"/><stop offset=".25" stop-color="#163c3e"/><stop offset="1" stop-color="#0d262d"/></linearGradient>
+<linearGradient id="glass" x1="0" y1=".1" x2=".8" y2="1"><stop stop-color="#193638"/><stop offset=".42" stop-color="#0d212b"/><stop offset="1" stop-color="#081820"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#ffe7a1"/><stop offset=".23" stop-color="#b37b38"/><stop offset=".44" stop-color="#f1ca72"/><stop offset="1" stop-color="#91542b"/></linearGradient>
+<pattern id="pattern" width="28" height="31" patternUnits="userSpaceOnUse" patternTransform="skewX(-8)"><path d="M0 0L14 9L28 0M0 6L14 15L28 6M-14 16L0 25L14 16L28 25L42 16M-14 22L0 31L14 22L28 31L42 22" stroke="#c4dbc0" opacity=".11" fill="none" stroke-width="1.2"/></pattern>
+</defs>
+<path d="M0 42L19 20L31 4L385 4L397 20L416 42L397 63L385 80L31 80L19 63Z" fill="#211f19" stroke="url(#metal)" stroke-width="2"/>
+<path d="M11 42L35 8H381L405 42L381 76H35Z" fill="url(#lacquer)" stroke="url(#metal)" stroke-width="2"/>
+<path d="M21 42L39 12H377L395 42L377 72H39Z" fill="url(#pattern)" stroke="#fff38b" stroke-opacity=".36"/>
+<g transform="translate(208 42) "><g transform="scale(-1 1)"><path d="M30 -38H160L178 -41L173 -26L194 0L170 30L179 40L166 38H76L168 34L155 29L184 0L164 -32Z" fill="url(#metal)"/><path d="M133 0L151 -4L166 -20L162 -7L179 0L161 8L166 18L150 4Z" fill="url(#metal)"/><path d="M154 0L162 -4L169 0L162 4Z" fill="#422022"/></g><g transform="scale(1 1)"><path d="M30 -38H160L178 -41L173 -26L194 0L170 30L179 40L166 38H76L168 34L155 29L184 0L164 -32Z" fill="url(#metal)"/><path d="M133 0L151 -4L166 -20L162 -7L179 0L161 8L166 18L150 4Z" fill="url(#metal)"/><path d="M154 0L162 -4L169 0L162 4Z" fill="#422022"/></g></g>
+<path d="M208 0L225 6L208 13L191 6ZM208 71L225 78L208 84L191 78Z" fill="url(#metal)"/>
+</svg>
