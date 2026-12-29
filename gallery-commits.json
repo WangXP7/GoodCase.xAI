@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timeBasis": "Latest Git committer timestamp for the case directory (standalone entries use their own file)",
-  "snapshot": "6f03fc7056637ea53f877e50ba3e5f01aaa2b2b3",
+  "snapshot": "0e27eb9fc54b5ccae4d4172c79beb2b96227df8c",
   "entries": {
     "codex/2066-world-cup/index.html": {
       "committedAt": "2026-11-15T05:15:50Z",
@@ -139,8 +139,8 @@
       "scope": "codex/pixel-armored-soldier"
     },
     "codex/serpent-survivor/index.html": {
-      "committedAt": "2026-11-15T05:15:50Z",
-      "commit": "8c68acb5d0282efecca5338899513201142398fd",
+      "committedAt": "2026-12-29T11:00:17Z",
+      "commit": "0e27eb9fc54b5ccae4d4172c79beb2b96227df8c",
       "scope": "codex/serpent-survivor"
     },
     "codex/silk-scroll/index.html": {
